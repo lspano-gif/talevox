@@ -2,7 +2,7 @@
 
 Full-cast AI audiobooks from any EPUB or text file. A narrator plus a distinct AI voice for every character, performed with emotion, with light, purposeful sound design. Web + iOS + Android.
 
-> Status: **design phase**. This repo holds the product research, decisions, specs, and a clickable UI prototype. No application code yet.
+> Status: **design phase**. This repo holds the product research, decisions, specs, and the mobile app UI (sample data, no backend yet). No application code yet.
 
 ## Product in one paragraph
 Upload a book and Talevox detects every character, casts a consistent voice for each, and renders an unabridged "enhanced audiobook." The target feel is the Classic Audible edition of *Dungeon Crawler Carl*, not a full audio drama: processed voices for in-world AIs and systems, occasional signature effects, and music stings at chapter and scene breaks. Users start free (first chapter or starter credits), then earn credits by watching ads, buying credits, or producing chapters for the community library, where listeners donate credits to fund public-domain and author-licensed books.
@@ -16,7 +16,7 @@ Upload a book and Talevox detects every character, casts a consistent voice for 
 | [docs/open-source-backbone.md](docs/open-source-backbone.md) | Open-source projects and models we can build on, with licenses |
 | [docs/specs/voice-consistency.md](docs/specs/voice-consistency.md) | Spec: the "Series Bible" (character registry, identity resolution, voice locking, drift QA) |
 | [db/schema.sql](db/schema.sql) | Draft Postgres/Supabase schema for the voice-consistency spec |
-| [prototype/index.html](prototype/index.html) | Clickable app prototype (Home, Create, Cast sheet, Player, Wallet). Deployed to Netlify via `netlify.toml` |
+| [app/index.html](app/index.html) | Mobile web app UI (Home, Create, Cast sheet, Player, Wallet) with sample data, live at https://talevox.netlify.app |
 
 Where an older doc conflicts with the decisions log, the decisions log wins. For example, research-and-plan predates the "enhanced audiobook" decision, which reduced the cinematic SFX/score scope and cost.
 

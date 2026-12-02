@@ -1,6 +1,6 @@
-# Netlify: deploy the clickable prototype as a static site (no build step).
+# Netlify: deploy the Talevox mobile web app as a static site (no build step).
 [build]
-  publish = "prototype"
+  publish = "app"
   command = ""
 
 [[headers]]

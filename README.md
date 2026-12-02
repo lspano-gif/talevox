@@ -16,6 +16,7 @@ Upload a book and Talevox detects every character, casts a consistent voice for 
 | [docs/open-source-backbone.md](docs/open-source-backbone.md) | Open-source projects and models we can build on, with licenses |
 | [docs/specs/voice-consistency.md](docs/specs/voice-consistency.md) | Spec: the "Series Bible" (character registry, identity resolution, voice locking, drift QA) |
 | [db/schema.sql](db/schema.sql) | Draft Postgres/Supabase schema for the voice-consistency spec |
+| [docs/free-voices.md](docs/free-voices.md) | Plan for a no-per-character-fee voice library (Kokoro now, owned Qwen3-TTS voices next) |
 | [app/index.html](app/index.html) | Mobile web app UI (Home, Create, Cast sheet, Player, Wallet) with sample data, live at https://talevox.netlify.app |
 
 Where an older doc conflicts with the decisions log, the decisions log wins. For example, research-and-plan predates the "enhanced audiobook" decision, which reduced the cinematic SFX/score scope and cost.
